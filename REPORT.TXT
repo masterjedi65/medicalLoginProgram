@@ -1,0 +1,22 @@
+1. Alex Chapa Jr (large and sole collaborator).  From the getgo, I primarily struggled over implmentation and 
+getting the files imported and to work.  From the planning face I mostly fixated on methods,
+things I wanted to implment, troubleshooting, and similar topics. I outlined
+the methods we must work with and broke down their functions.  From there,
+I had to decipher what should work with what and parameters and things to consider, like
+case sensitivity.  
+
+2. I believe everything is correct. I faced issues with infinite loops, parsing data, looping my
+login method, and simply just syntax issues. Nonetheless, the progress I made was 
+through trial and error and implementing different parameters, methods, and asking friends for possible inputs. 
+
+3. One of the biggest issues came with finding the oldest media, which I preserved and simply solved in my Driver class. 
+Nonetheless, Throughout the assignment, the biggest challenges were the implementation of the code
+and troubleshooting.  With projects where you are given a task and must determine and
+steer your own sense of direction, the broadness and quantity of possible of approaches
+can seem overwhelming.  In my case, knowing what to implement in Java, considering the logic
+of looping and getting the index, formatting, and overall just logic as a whole, was the biggest issue.
+Outside of this, debugging and finding new bugs in my code was always tedious, sometimes
+requiring me to rewrite code entirely.  Throughout the development of this course, I have struggled, but through these
+Projects and Class Activities, I have become a better Computer Scientist, student, and utimately better
+versed in my major and the field as a whole than I was before.  I am beyond proud with this project and
+have tested every method, errors, and tried to fix formatting.
